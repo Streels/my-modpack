@@ -1,0 +1,29 @@
+# Minecraft and launcher files
+/.cache/
+/downloads/
+/logs/
+/crash-reports/
+/debug/
+/natives/
+/saves/
+/screenshots/
+/server-resource-packs/
+/resourcepacks/
+/shaderpacks/
+/options*.txt
+/servers.dat*
+/usercache.json
+/usernamecache.json
+/launcher*.json
+/TLauncherAdditional.json
+/My Modpack.json
+/hs_err_pid*.log
+/replay_pid*.log
+
+# Installed binaries
+*.jar
+
+# Generated loader defaults
+/config/fml.toml
+/config/neoforge-client.toml
+/config/neoforge-common.toml
